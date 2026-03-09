@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cobrador Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Chart.js for Dashboard -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="dark-theme">
+    <div id="app">
+        <!-- Header -->
+        <header class="header-actions">
+            <button id="theme-toggle" class="icon-btn"><i class="ph ph-sun"></i></button>
+        </header>
+
+        <!-- Main Content -->
+        <main id="main-content" class="no-scrollbar">
+            <!-- Views will be injected here -->
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <button class="nav-item active" data-tab="dashboard">
+                <i class="ph ph-house"></i>
+                <span>Início</span>
+            </button>
+            <button class="nav-item primary" data-tab="add">
+                <i class="ph ph-plus-circle"></i>
+            </button>
+            <button class="nav-item" data-tab="debtors">
+                <i class="ph ph-users"></i>
+                <span>Devedores</span>
+            </button>
+        </nav>
+    </div>
+
+    <!-- Modals -->
+    <div id="payment-modal" class="modal-overlay hidden">
+        <!-- Payment License Screen -->
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
